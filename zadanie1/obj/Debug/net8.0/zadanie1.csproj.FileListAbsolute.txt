@@ -1,0 +1,14 @@
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\obj\Debug\net8.0\zadanie1.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\obj\Debug\net8.0\zadanie1.AssemblyInfoInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\obj\Debug\net8.0\zadanie1.AssemblyInfo.cs
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\obj\Debug\net8.0\zadanie1.csproj.CoreCompileInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\bin\Debug\net8.0\zadanie1.exe
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\bin\Debug\net8.0\zadanie1.deps.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\bin\Debug\net8.0\zadanie1.runtimeconfig.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\bin\Debug\net8.0\zadanie1.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\bin\Debug\net8.0\zadanie1.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\obj\Debug\net8.0\zadanie1.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\obj\Debug\net8.0\refint\zadanie1.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\obj\Debug\net8.0\zadanie1.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\obj\Debug\net8.0\zadanie1.genruntimeconfig.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\zadanie1\obj\Debug\net8.0\ref\zadanie1.dll

@@ -1,0 +1,14 @@
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\bin\Debug\net8.0\rozgrzewka.exe
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\bin\Debug\net8.0\rozgrzewka.deps.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\bin\Debug\net8.0\rozgrzewka.runtimeconfig.json
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\bin\Debug\net8.0\rozgrzewka.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\bin\Debug\net8.0\rozgrzewka.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\obj\Debug\net8.0\rozgrzewka.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\obj\Debug\net8.0\rozgrzewka.AssemblyInfoInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\obj\Debug\net8.0\rozgrzewka.AssemblyInfo.cs
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\obj\Debug\net8.0\rozgrzewka.csproj.CoreCompileInputs.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\obj\Debug\net8.0\rozgrzewka.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\obj\Debug\net8.0\refint\rozgrzewka.dll
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\obj\Debug\net8.0\rozgrzewka.pdb
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\obj\Debug\net8.0\rozgrzewka.genruntimeconfig.cache
+D:\OneDrive - Politechnika Wroclawska\PRACA-GIGANCI\MOJE KURSY ROCZNE\C#\12_Metody-cz1\source_code\rozgrzewka\obj\Debug\net8.0\ref\rozgrzewka.dll
